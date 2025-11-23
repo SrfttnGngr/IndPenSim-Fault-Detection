@@ -1,0 +1,17 @@
+# Ignore the Dataset (Too large)
+Mendeley_data/
+*.csv
+
+# Ignore the Virtual Environment (Thousands of junk files)
+venv/
+env/
+.env
+
+# Ignore Python Caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore OS System Files
+.DS_Store
+Thumbs.db
